@@ -1,0 +1,179 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{array}
+
+\usepackage[dvipsnames]{xcolor}
+\definecolor{lightblue}{RGB}{0, 120, 250}
+\definecolor{goodblue}{RGB}{0, 20, 200}
+\definecolor{darkgray}{RGB}{60, 60, 60}
+
+\usepackage[
+    colorlinks = true,
+    linkcolor = goodblue,
+    urlcolor  = goodblue,
+    citecolor = goodblue,
+    anchorcolor = goodblue
+]{hyperref}
+
+\pagenumbering{gobble}
+
+\usepackage{geometry}
+\geometry{a4paper, tmargin=0.75cm, bmargin=0.75cm, lmargin=0.3cm, rmargin=0.3cm}
+
+\color{darkgray}
+
+% fill the page vertically: leftover space is shared by the stretchable
+% inter-section gaps, so the sections spread across the full height.
+\flushbottom
+
+% ---- consistent spacing knobs ----
+\setlength{\parindent}{0pt}
+\newlength{\cvlabelwidth}\setlength{\cvlabelwidth}{0.16\textwidth}
+\newcommand{\sectionsep}{\vspace{3.5mm plus 1fil}}  % stretchable gap between sections
+\newcommand{\entrysep}{\vspace{2mm}}                % fixed gap between entries within a section
+
+% tight, uniform bullet lists (no more negative \vspace hacks)
+\renewcommand{\labelitemi}{$\triangleright$}
+\setlist[itemize]{leftmargin=1.4em, topsep=1pt, itemsep=1pt, parsep=0pt, partopsep=0pt}
+
+% one section = bold label in a left column, content in the right column
+\newcommand{\cvsectionbody}[2]{%
+  \begin{minipage}[t]{\cvlabelwidth}\raggedright\textbf{#1}\end{minipage}%
+  \begin{minipage}[t]{\dimexpr\textwidth-\cvlabelwidth\relax}#2\end{minipage}%
+  \par
+}
+\newcommand{\cvsection}[2]{\cvsectionbody{#1}{#2}\sectionsep}
+
+% institution/role header line with a right-aligned date
+\newcommand{\cvhead}[2]{#1\hfill #2\par}
+% indented detail block (used under education entries)
+\newcommand{\cvdetail}[1]{\hspace*{2.25mm}\begin{minipage}[t]{\dimexpr\linewidth-2.25mm\relax}#1\end{minipage}\par}
+
+\begin{document}
+
+\begin{center}
+  {\huge\textbf{Gianluca Galletti}}\\[1mm]
+  \rule{\textwidth}{0.2mm}\\[1.5mm]
+  {\small
+    \href{mailto:ggalletti@tutanota.com}{\color{lightblue}ggalletti@tutanota.com} \ $|$ \
+    \href{https://gerkone.github.io/}{website} \ $|$ \
+    \href{https://github.com/gerkone}{github} \ $|$ \
+    \href{https://scholar.google.com/citations?user=EwdSrbsAAAAJ&hl=en}{scholar} \ $|$ \
+    \href{https://www.linkedin.com/in/gianluca-galletti/}{linkedin}%
+  }
+\end{center}
+
+\vspace{2mm}
+
+\cvsection{PROFILE}{%
+  I'm a second year PhD student at JKU Linz, applying machine learning and generative modeling to accelerate large-scale plasma physics simulations. I am also working on agentic systems for engineering. Previously, I've worked on fluid dynamics, graph neural networks, equivariance, reinforcement learning, and autonomous driving.%
+}
+
+\cvsection{EXPERIENCE}{%
+  \cvhead{\raisebox{0pt}{\includegraphics[height=7pt]{logos/jku.pdf}} \textbf{Johannes Kepler Universität} -- \textit{Doctoral researcher}}{Oct 2024 - ongoing}
+  \textit{Linz, Austria}
+  \begin{itemize}
+    \item Large-scale plasma fusion simulations, in collaboration with \href{https://ccfe.ukaea.uk/}{UKAEA}.
+    \item Data scaling and alignment of neural surrogates for industrial simulations.
+  \end{itemize}
+  \entrysep
+
+  \cvhead{\raisebox{-1pt}{\includegraphics[height=9pt]{logos/mistral.pdf}} \textbf{Mistral AI} -- \textit{Intern}}{Apr 2026 - Jul 2026}
+  \textit{Paris, France}
+  \begin{itemize}
+    \item Agentic workflows to automate engineering pipelines.
+  \end{itemize}
+  \entrysep
+
+  \cvhead{\raisebox{-0pt}{\includegraphics[height=8pt]{logos/tum.pdf}} \textbf{Technische Universität München} -- \textit{Student researcher}}{Oct 2022 - Sep 2023}
+  \textit{Munich, Germany}
+  \begin{itemize}
+    \item Particle fluid problems with (equivariant) graph neural networks.
+  \end{itemize}
+  \entrysep
+
+  \cvhead{\raisebox{-1.5pt}{\includegraphics[height=8.8pt]{logos/celonis.pdf}} \textbf{Celonis} -- \textit{Working student}}{Dec 2021 - Feb 2023}
+  \textit{Munich, Germany}
+  \begin{itemize}
+    \item Process model simulation (DES), released to production.
+  \end{itemize}%
+}
+
+\cvsection{EDUCATION}{%
+  \cvhead{\raisebox{0pt}{\includegraphics[height=8pt]{logos/tum.pdf}} \textbf{Technische Universität München}}{Oct 2021 -- Aug 2024}
+  \textit{Munich, Germany}\par
+  \vspace{0.5mm}
+  \cvdetail{%
+    MSc in Informatics -- \textit{Honors}\\
+    Thesis: \textit{Embedding Topological Graphs for Euclidean GNNs}\\
+    Supervisor: Prof. \textit{Stephan G\"unnemann}; Advisors: \emph{Nicholas Gao}, \emph{Arthur Kosmala}%
+  }
+  \entrysep
+
+  \cvhead{\raisebox{-2pt}{\includegraphics[height=12pt]{logos/unibo.pdf}} \textbf{Alma Mater Studiorum}}{Sep 2018 -- Oct 2021}
+  \textit{Bologna, Italy}\par
+  \vspace{0.5mm}
+  \cvdetail{%
+    BSc in Computer science -- \textit{Summa Cum Laude}\\
+    Thesis: \textit{The pyTORCS Environment for Deep Reinforcement Learning}\\
+    Supervisor: Prof. \textit{Andrea Asperti}%
+  }%
+}
+
+\cvsection{SELECTED \newline PAPERS}{%
+  % {\sl \textit{A Shortcut to Statistically Steady-State Turbulence with Flow Matching}
+  % [\href{https://arxiv.org/abs/2604.06085}{paper}]}
+  % \\ \textbf{G Galletti}$^*$, G Gutenbruner$^*$, \textit{[JKU-UKAEA collaboration authors]}. preprint, 2026.
+  % \entrysep
+  %
+  {\sl \textit{Physics-Informed Neural Compression of High-Dimensional Plasma Data}
+  [\href{https://arxiv.org/abs/2602.04758}{paper}]}\\
+  \cvdetail{\textbf{G Galletti}, \textit{[JKU-UKAEA collaboration authors]}\\ preprint, 2026.}
+  \entrysep
+
+  {\sl \textit{GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations}
+  [\href{https://www.thetimes.com/uk/science/article/british-breakthrough-brings-nuclear-fusion-a-step-closer-zbgc8x2gp}{Times}, \href{https://arxiv.org/abs/2510.07314}{paper}]}\\
+  \cvdetail{F Paischer$^*$ and \textbf{G Galletti}$^*$, \textit{[JKU-UKAEA collaboration authors]}\\ NeurIPS 2025.}
+  \entrysep
+
+  {\sl \textit{LagrangeBench: A Lagrangian Fluid Mechanics Benchmarking Suite}
+  (\href{https://arxiv.org/pdf/2309.16342.pdf}{paper}, \href{https://github.com/tumaer/lagrangebench}{code})}\\
+  \cvdetail{A Toshev$^*$ and \textbf{G Galletti}$^*$, F Fritz, S Adami, NA Adams\\ NeurIPS 2023 Datasets and Benchmarks Track.}
+  \entrysep
+
+  {\sl \textit{Learning Lagrangian Fluid Mechanics with $E(3)$-Equivariant GNN} (\href{https://arxiv.org/pdf/2305.15603.pdf}{paper}, \href{https://github.com/tumaer/sph-hae}{code}).}\\
+  \cvdetail{A Toshev, \textbf{G Galletti}, J Brandstetter, S Adami, NA Adams\\ Geometric Science of Information 2023 (oral).}%
+}
+
+\cvsection{PROJECTS}{%
+  {\sl \textbf{gyaradax}}, on \href{https://github.com/gerkone/gyaradax}{github} (\href{https://arxiv.org/abs/2604.06085}{paper})\\
+  Differentiable gyrokinetic solver in JAX with custom CUDA kernels.
+  \entrysep
+
+  {\sl \textbf{Neural Gyrokinetics}}, on \href{https://github.com/ml-jku/neural-gyrokinetics}{github}\\
+  ML tools to accelerate plasma simulations. Monorepo for \href{https://arxiv.org/abs/2510.07314}{GyroSwin} and \href{https://arxiv.org/abs/2602.04758}{PINC}.
+  \entrysep
+
+  {\sl \textbf{JAX-SPH}}, on \href{https://github.com/tumaer/jax-sph}{github}\\
+  Differentiable, ML-oriented Smoothed Particle Hydrodynamics solver, in JAX.
+  \entrysep
+
+  {\sl \textbf{Equivariant jax}}, \textbf{[}\href{https://github.com/gerkone/segnn-jax/}{segnn-jax}, \href{https://github.com/gerkone/painn-jax/}{painn-jax}, \href{https://github.com/gerkone/egnn-jax/}{egnn-jax}\textbf{]}\\
+  JAX implementation of some popular equivariant models.
+  % \entrysep
+  % {\sl \textbf{pyTORCS}}, on \href{https://github.com/gerkone/pyTORCS-docker/}{github}\\
+  % Container-based car racing environment for reinforcement learning.%
+}
+
+\cvsection{SKILLS}{%
+  {\sl \textbf{Languages:}} Python, C++/CUDA. Also English (fluent), German (basic) and Italian (native).\\
+  {\sl \textbf{Other:}} pytorch, JAX, Docker, ROS%
+}
+
+\cvsectionbody{PERSONAL}{%
+  Traditional archery, running, motorsports, climbing.%
+}
+
+\end{document}

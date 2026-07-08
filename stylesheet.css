@@ -82,6 +82,7 @@
   --card-hover: rgba(40, 40, 65, 0.9);
   --card-border: #444;
   --name: #ffffff;
+  --rule: #ffffff;
 }
 [data-theme="light"] {
   --bg: #f0efe8;
@@ -94,6 +95,7 @@
   --card-hover: rgba(240, 240, 235, 0.95);
   --card-border: #bbb;
   --name: #111;
+  --rule: #555;
 }
 
 a {
@@ -173,12 +175,13 @@ heading {
   color: var(--heading);
   font-family: 'Courier New', Courier, monospace;
   font-size: 22px;
+  font-weight: bold;
 }
 
 h1, h2, h3 {
   color: var(--heading);
   font-family: 'Courier New', Courier, monospace;
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid var(--rule);
   padding-bottom: 4px;
   margin-bottom: 12px;
 }
@@ -253,34 +256,72 @@ span.highlight {
   text-decoration: none;
 }
 
+.star-badge {
+  height: 19px;
+  display: block;
+}
+
+/* repo link + star kept together as one atomic, seamless block */
+.repo-star {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  text-decoration: none;
+  vertical-align: middle;
+}
+.repo-star code {
+  color: var(--accent);
+  font-weight: bold;
+}
+.repo-star:hover code {
+  color: var(--link);
+  font-style: italic;
+}
+/* inside a card title, the repo name reads as the heading */
+.cardtitle .repo-star code {
+  color: var(--heading);
+  font-style: normal;
+}
+.cardtitle .repo-star:hover code {
+  color: var(--link);
+}
+/* multi-repo title: tighter spacing so all repos fit one line at full size */
+.cardtitle-repos {
+  gap: 6px 9px;
+}
+.cardtitle-repos .repo-star {
+  gap: 4px;
+}
+.title-suffix {
+  color: var(--heading);
+  font-weight: bold;
+}
+
 * {
   box-sizing: border-box;
 }
 
-/* project cards */
-.column {
-  float: left;
-  width: 50%;
-  padding: 0 8px;
-}
-
+/* project cards — 2x2 grid with equal rows so all cards are exactly the same size */
 .row {
-  margin: 0 -4px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: 1fr;
+  gap: 16px;
   padding: 16px 0;
-}
-
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
 }
 
 .cardtitle {
   color: var(--heading);
-  font-style: bold;
+  font-weight: bold;
   font-family: 'Courier New', Courier, monospace;
   word-spacing: normal;
   overflow-wrap: break-word;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
 }
 
 /* Style the counter cards */
@@ -288,11 +329,14 @@ span.highlight {
   box-shadow: 0 4px 8px 4px rgba(0, 0, 0, 0.15);
   border: 1px solid var(--card-border);
   padding: 16px;
-  margin: 16px 0;
   text-align: center;
   background-color: var(--card-bg);
   font-family: 'Courier New', Courier, monospace;
   text-wrap: wrap;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s;
 }
 
 .card p,
@@ -327,15 +371,10 @@ span.highlight {
     line-height: 1.6;
   }
 
-  /* Responsive columns */
-  .column {
-    width: 100%;
-    display: block;
-    margin-bottom: -16px;
-  }
-
+  /* Responsive columns: stack the cards in one column, sized to content */
   .row {
-    margin-top: -16px;
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
   }
 
   /* hide original pfp */
@@ -386,9 +425,8 @@ span.highlight {
 
   /* scale things up */
 
-  .github-button {
-    transform: scale(10.8);
-    transform-origin: top left;
+  .star-badge {
+    height: 26px;
   }
 
   body,

@@ -1,233 +1,288 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gianluca Galletti</title>
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-  <link rel="icon" type="image/png" href="images/triceracop_icon.jpg">
   <meta name="author" content="Gianluca Galletti">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="PhD student at JKU Linz working on machine learning and generative modeling for large-scale plasma turbulence simulations.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gianluca Galletti">
+  <meta property="og:description" content="Machine learning and generative modeling for large-scale plasma turbulence simulations.">
+  <meta property="og:url" content="https://gerkone.github.io/">
+  <meta property="og:image" content="https://gerkone.github.io/images/profile.jpg">
+  <link rel="canonical" href="https://gerkone.github.io/">
+  <link rel="icon" type="image/jpeg" href="images/triceracop_icon.jpg">
+  <script src="site.js?v=2"></script>
+  <link rel="stylesheet" href="stylesheet.css?v=4">
 </head>
 
 <body>
-  <button class="theme-toggle" onclick="toggleTheme()" title="Toggle light/dark mode">
-    <span id="theme-icon">&#9788;</span>
-  </button>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
 
-  <table style="width:100%;max-width:850px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
+  <main class="page home">
+    <header>
+      <div class="intro">
+        <h1>Gianluca Galletti</h1>
+        <div class="photo">
+          <img src="images/profile.webp" width="400" height="400" alt="Gianluca Galletti">
+          <img src="images/profile_alt.webp" width="400" height="400" alt="" loading="lazy">
+        </div>
+        <div class="about">
+          <p>
+            I'm a PhD student in Johannes Brandstetter's group at JKU Linz in Austria. I work on machine learning and
+            differentiable solvers for large-scale physics simulations, mostly turbulence in fusion plasmas.
+          </p>
+          <p>
+            In 2026 I interned at <a href="https://mistral.ai">Mistral AI</a> in Paris on agentic workflows for
+            engineering. I completed my MSc at TU Munich, where I worked on particle fluids and did process
+            simulation at <a href="https://celonis.com">Celonis</a>. Before that I got my BSc from the University of
+            Bologna (my hometown) and was part of its <a href="https://motorsport.unibo.it/">autonomous racing student club</a>.
+          </p>
+          <p>
+            Outside of work I practice traditional archery, run, hike, climb, and enjoy motorsports.
+          </p>
+        </div>
+      </div>
+      <ul class="links">
+        <li><a href="https://scholar.google.com/citations?user=EwdSrbsAAAAJ&amp;hl=en">Scholar</a></li>
+        <li><a href="https://github.com/gerkone/">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/gianluca-galletti/">LinkedIn</a></li>
+        <li><a href="assets/galletti_CV.pdf">CV</a></li>
+        <li><a href="mailto:ggalletti@tutanota.com">Email</a></li>
+      </ul>
+    </header>
 
-        <!-- bio -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td class="main">
-              <p class="name">
-                <name>Gianluca Galletti</name>
-              </p>
-              <span class="pfpmobile">
-                <img style="width:100%;max-width:100%;border-radius:50%;" alt="profile photo" src="images/profile.jpg">
-              </span>
-              <p class="bio">
-                I'm a PhD student in Johannes Brandstetter's group at JKU Linz (Austria), working on
-                large-scale turbulent physical simulations with machine learning and generative modeling.
-                <br><br>
-                I got my Master's degree from TU Munich and my Bachelor's degree at the
-                University of Bologna, my birthplace and hometown.
-                <br><br>
-                I have been practicing traditional archery for 5 years. I also run,
-                and enjoy motorsports, as well as hiking and climbing.
-              </p>
-              <p class="refs">
-                <a href="https://github.com/gerkone/">Github</a>&nbsp|&nbsp
-                <a href="https://scholar.google.com/citations?user=EwdSrbsAAAAJ&hl=en">Google Scholar</a> &nbsp|&nbsp
-                <a href="assets/galletti_CV.pdf">CV</a>&nbsp|&nbsp
-                <a href="mailto:ggalletti@tutanota.com">Email</a>
-              </p>
-            </td>
-            <td class="pfp">
-              <img style="width:100%;max-width:100%;border-radius:50%;" alt="profile photo" src="images/profile.jpg" onmouseover="this.src='images/profile_alt.jpg';" onmouseout="this.src='images/profile.jpg';">
-            </td>
-          </tr>
-        </tbody></table>
+    <section id="news">
+      <h2>News</h2>
+      <ul class="dated">
+        <li><time datetime="2026-07">Jul 2026</time><span>Finished my internship at Mistral AI.</span></li>
+        <li><time datetime="2026-05">May 2026</time><span><a href="https://arxiv.org/abs/2604.09543">ANTIC</a> accepted at <b>ICML 2026</b>.</span></li>
+        <li><time datetime="2026-04">Apr 2026</time><span>Released <span class="nowrap"><img class="icon" src="images/gyaradax_icon.webp" width="22" height="22" alt=""> <a href="blog/gyaradax.html">gyaradax</a></span>, your local gyrokinetics JAX code.</span></li>
+        <li><time datetime="2025-12">Dec 2025</time><span><span class="nowrap"><img class="icon" src="images/gyroswin_icon.webp" width="22" height="22" alt=""> <a href="#gyroswin">GyroSwin</a></span> featured in <a href="https://www.thetimes.com/uk/science/article/british-breakthrough-brings-nuclear-fusion-a-step-closer-zbgc8x2gp">The Times</a>.</span></li>
+      </ul>
+    </section>
 
-        <!-- research -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
-              <p class="bio">
-              Currently working on modeling plasma turbulence in Tokamaks (gyrokinetic simulations) with machine learning,
-              a joint project with the <a href="https://ccfe.ukaea.uk/">UK Atomic Energy Authority</a>,
-              as well as domain adaptation and robustness for industrial processing in a variety of application and manufacturing conditions
-              in collaboration with the <a href="https://www.lcm.at/">Linz Center of Mechatronics</a>.
-              <br><br>
-              During my Master's, I applied Graph Neural Networks and Equivariance to particle fluid problems.
-              In the past I was involved in an <a href="https://motorsport.unibo.it/">autonomous racing student club</a>, as well as
-              reinforcement learning and computer vision projects.<br>
-              I've also worked in industry throughout my Master's, on process mining and simulation at <a href="https://celonis.com">Celonis</a>.
-              <br><br>
-              If you are looking for a BSc/MSc thesis in my research areas, reach out at <a href="mailto:galletti@ml.jku.at"><code>galletti[at]ml.jku.at</code></a>
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
+    <section id="research">
+      <h2>Research</h2>
+      <p>
+        My main topic is plasma turbulence, a joint project with the
+        <a href="https://ccfe.ukaea.uk/">UK Atomic Energy Authority</a>. Gyrokinetic simulations describe turbulent
+        transport well, but they are extremely expensive to run and produce massive volumes of data (five-dimensional
+        and high resolution). I work across several sides of this bottleneck: we started from autoregressive neural
+        surrogates (<a href="https://arxiv.org/abs/2510.07314">GyroSwin</a>), which evolved into generative models
+        that sample statistics of turbulence directly (<a href="https://arxiv.org/abs/2607.13022">GyroFlow</a>).
+        Alongside this, I have experimented with neural and traditional compression of these high-dimensional
+        simulation fields.
+      </p>
+      <p>
+        In parallel, I have been co-developing (with <a href="https://gd193.github.io/">@Eric</a>, and thanks
+        to advances in coding agents) an extremely fast, differentiable GPU solver
+        (<a href="https://arxiv.org/abs/2604.06085">gyaradax</a>). This enables rapid development of new quasilinear
+        models, direct coupling to transport codes (<a href="https://github.com/google-deepmind/torax">TORAX</a>),
+        and gradient-based optimization.
+      </p>
+      <p>
+        Together, these ML and numerical efforts aim at an end-to-end pipeline that accelerates integrated transport
+        modeling. Fast, differentiable turbulence models make it feasible to explore reactor scenarios at scale,
+        hopefully making tokamak optimization and control easier.
+      </p>
+      <p>
+        If you are looking for a BSc/MSc thesis in my research areas, reach out at
+        <a href="mailto:galletti@ml.jku.at"><code>galletti[at]ml.jku.at</code></a>.
+      </p>
+    </section>
 
-        <!-- papers -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <heading>Selected publications</heading>
+    <section id="publications">
+      <h2>Selected publications</h2>
 
-                <p>
-                  <a href=https://arxiv.org/abs/2604.06085> gyaradax: Local Gyrokinetics in JAX </a> -- <a href=https://github.com/gerkone/gyaradax class="code-button">[code]</a> <br>
-                  <b class="my-name">G. Galletti<span class="equal-contribution">*</span></b>, E. Volkmann<span class="equal-contribution">*</span>, J. Brandstetter <br>
-                  <span>&#8618;</span> 2026, preprint.
-                </p>
+      <article class="pub" id="gyroflow">
+        <img class="badge logo" src="images/gyroflow_icon.svg?v=4" width="48" height="48" alt="" data-inline-svg>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2607.13022">A Shortcut to Statistically Steady-State Turbulence with Flow Matching</a></h3>
+          <p class="authors"><b>G.&nbsp;Galletti*</b>, G.&nbsp;Gutenbrunner*, W.&nbsp;Hornsby, L.&nbsp;Zanisi, N.&nbsp;Carey, S.&nbsp;Pamela, J.&nbsp;Brandstetter, F.&nbsp;Paischer</p>
+          <p class="meta"><span class="venue">Preprint 2026</span><a href="https://github.com/ml-jku/neural-gyrokinetics">code</a><a href="https://huggingface.co/datasets/gerkone/cbc-gyroswin-256traj">data</a></p>
+        </div>
+      </article>
 
-                <p>
-                  <a href=https://arxiv.org/abs/2602.04758> Physics-Informed Neural Compression of High-Dimensional Plasma Data </a> -- <a href=https://github.com/ml-jku/neural-gyrokinetics class="code-button">[code]</a> <br>
-                  <b class="my-name">G. Galletti</b>, G. Gutenbrunner, SS. Cranganore, W. Hornsby, L. Zanisi, N. Carey, S. Pamela, J. Brandstetter, F. Paischer <br>
-                  <span>&#8618;</span> 2026, preprint.
-                </p>
+      <article class="pub" id="gyroswin">
+        <img class="badge" src="images/gyroswin_icon.webp" width="48" height="48" alt="">
+        <div>
+          <h3><a href="https://arxiv.org/abs/2510.07314">GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations</a></h3>
+          <p class="authors">F.&nbsp;Paischer*, <b>G.&nbsp;Galletti*</b>, W.&nbsp;Hornsby, P.&nbsp;Setinek, L.&nbsp;Zanisi, N.&nbsp;Carey, S.&nbsp;Pamela, J.&nbsp;Brandstetter</p>
+          <p class="meta"><span class="venue">NeurIPS 2025</span><a href="https://github.com/ml-jku/neural-gyrokinetics">code</a><a href="https://huggingface.co/ml-jku?search_models=gyroswin">models</a><a href="https://huggingface.co/datasets/gerkone/cbc-gyroswin-256traj">data</a></p>
+        </div>
+      </article>
 
-                <p>
-                  <a href=https://arxiv.org/abs/2510.07314> GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations </a> -- <a href=https://github.com/ml-jku/neural-gyrokinetics class="code-button">[code]</a> <br>
-                  F Paischer<span class="equal-contribution">*</span> and <b class="my-name">G Galletti<span class="equal-contribution">*</span></b>, W Hornsby, P Setinek, L Zanisi, N Carey, S Pamela, J Brandstetter <br>
-                  <span>&#8618;</span> 2025, NeurIPS.
-                </p>
+      <article class="pub">
+        <img class="badge" src="images/lagrangebench_icon.svg" width="48" height="48" alt="">
+        <div>
+          <h3><a href="https://arxiv.org/abs/2309.16342">LagrangeBench: A Lagrangian Fluid Mechanics Benchmarking Suite</a></h3>
+          <p class="authors">A.&nbsp;P.&nbsp;Toshev*, <b>G.&nbsp;Galletti*</b>, F.&nbsp;Fritz, S.&nbsp;Adami, N.&nbsp;A.&nbsp;Adams</p>
+          <p class="meta"><span class="venue">NeurIPS 2023 (D&amp;B track)</span><a href="https://github.com/tumaer/lagrangebench">code</a><a href="https://zenodo.org/doi/10.5281/zenodo.10021925">data</a></p>
+        </div>
+      </article>
 
-                <p>
-                  <a href=https://arxiv.org/abs/2506.12007> SIMSHIFT: A Benchmark for Adapting Neural Surrogates to Distribution Shifts </a> -- <a href=https://github.com/psetinek/simshift class="code-button">[code]</a> <br>
-                  P. Setinek, <b class="my-name">G. Galletti</b>, T. Gross, D. Schnurer, J. Brandstetter, W. Zellinger <br>
-                  <span>&#8618;</span> 2025, preprint.
-                </p>
+      <article class="pub">
+        <img class="badge" src="images/e3gnn_icon.svg" width="48" height="48" alt="">
+        <div>
+          <h3><a href="https://arxiv.org/abs/2305.15603">Learning Lagrangian Fluid Mechanics with E(3)-Equivariant Graph Neural Networks</a></h3>
+          <p class="authors">A.&nbsp;P.&nbsp;Toshev, <b>G.&nbsp;Galletti</b>, J.&nbsp;Brandstetter, S.&nbsp;Adami, N.&nbsp;A.&nbsp;Adams</p>
+          <p class="meta"><span class="venue">GSI 2023 (oral)</span><a href="https://github.com/tumaer/sph-hae">code</a></p>
+        </div>
+      </article>
 
-                <p>
-                  <a href=https://arxiv.org/abs/2309.16342>LagrangeBench: A Lagrangian Fluid Mechanics Benchmarking Suite</a> -- <a href=https://github.com/tumaer/lagrangebench class="code-button">[code] </a> <br>
-                  AP Toshev<span class="equal-contribution">*</span> and <b class="my-name">G Galletti<span class="equal-contribution">*</span></b>, F Fritz, S Adami, NA Adams <br>
-                  <span>&#8618;</span> 2023, NeurIPS Datasets and Benchmarks.
-                </p>
+      <details class="more">
+        <summary>More publications</summary>
+        <ul>
+          <li>
+            <a href="https://arxiv.org/abs/2612.01444">GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence</a>
+            <p class="authors">G.&nbsp;Gutenbrunner, A.&nbsp;Radler, <b>G.&nbsp;Galletti</b>, W.&nbsp;Hornsby, L.&nbsp;Zanisi, N.&nbsp;Carey, E.&nbsp;Critelli, S.&nbsp;Pamela, J.&nbsp;Brandstetter, F.&nbsp;Paischer</p>
+            <p class="meta"><span class="venue">Preprint 2026</span><a href="https://gyrosplat.github.io/">blog</a><a href="https://github.com/ml-jku/neural-gyrokinetics">code</a><a href="https://huggingface.co/datasets/CakeMixCore/gyrosplat-dataset-gkw">data</a></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2604.09543">ANTIC: Adaptive Neural Temporal In-situ Compressor</a>
+            <p class="authors">S.&nbsp;S.&nbsp;Cranganore*, A.&nbsp;Bodnar*, <b>G.&nbsp;Galletti</b>, F.&nbsp;Paischer, J.&nbsp;Brandstetter</p>
+            <p class="meta"><span class="venue">ICML 2026</span></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2604.06085">gyaradax: Local Gyrokinetics JAX Code</a>
+            <p class="authors"><b>G.&nbsp;Galletti*</b>, E.&nbsp;Volkmann*, J.&nbsp;Brandstetter</p>
+            <p class="meta"><span class="venue">ICML 2026 Workshop on AI for Science</span><a href="https://github.com/gerkone/gyaradax">code</a><a href="blog/gyaradax.html">blog</a></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2602.15820">Stabilizing Test-Time Adaptation of High-Dimensional Simulation Surrogates via D-Optimal Statistics</a>
+            <p class="authors">A.&nbsp;Zimmel, P.&nbsp;Setinek, <b>G.&nbsp;Galletti</b>, J.&nbsp;Brandstetter, W.&nbsp;Zellinger</p>
+            <p class="meta"><span class="venue">ICLR 2026 Workshop on Test-Time Updates</span></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2602.04758">Physics-Informed Neural Compression of High-Dimensional Plasma Data</a>
+            <p class="authors"><b>G.&nbsp;Galletti</b>, G.&nbsp;Gutenbrunner, S.&nbsp;S.&nbsp;Cranganore, W.&nbsp;Hornsby, L.&nbsp;Zanisi, N.&nbsp;Carey, S.&nbsp;Pamela, J.&nbsp;Brandstetter, F.&nbsp;Paischer</p>
+            <p class="meta"><span class="venue">Preprint 2026</span><a href="https://github.com/ml-jku/neural-gyrokinetics">code</a><a href="https://huggingface.co/datasets/gerkone/pinc_gkw">data</a></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2511.01830">Towards Multi-Fidelity Scaling Laws of Neural Surrogates in CFD</a>
+            <p class="authors">P.&nbsp;Setinek, <b>G.&nbsp;Galletti</b>, J.&nbsp;Brandstetter</p>
+            <p class="meta"><span class="venue">NeurIPS 2025 Workshop on AI for Science</span></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2506.12007">SIMSHIFT: A Benchmark for Adapting Neural Surrogates to Distribution Shifts</a>
+            <p class="authors">P.&nbsp;Setinek, <b>G.&nbsp;Galletti</b>, T.&nbsp;Gross, D.&nbsp;Schnürer, J.&nbsp;Brandstetter, W.&nbsp;Zellinger</p>
+            <p class="meta"><span class="venue">Preprint 2025</span><a href="https://github.com/psetinek/simshift">code</a></p>
+          </li>
+          <li>
+            <a href="https://doi.org/10.1088/1741-4326/adfdfb">Neural operator surrogate models of plasma edge simulations: feasibility and data efficiency</a>
+            <p class="authors">N.&nbsp;Carey, L.&nbsp;Zanisi, S.&nbsp;Pamela, V.&nbsp;Gopakumar, J.&nbsp;Omotani, J.&nbsp;Buchanan, J.&nbsp;Brandstetter, F.&nbsp;Paischer, <b>G.&nbsp;Galletti</b>, P.&nbsp;Setinek</p>
+            <p class="meta"><span class="venue">Nuclear Fusion 2025</span></p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2403.04750">JAX-SPH: A Differentiable Smoothed Particle Hydrodynamics Framework</a>
+            <p class="authors">A.&nbsp;P.&nbsp;Toshev, H.&nbsp;Ramachandran, J.&nbsp;A.&nbsp;Erbesdobler, <b>G.&nbsp;Galletti</b>, J.&nbsp;Brandstetter, N.&nbsp;A.&nbsp;Adams</p>
+            <p class="meta"><span class="venue">ICLR 2024 Workshop on AI4DifferentialEquations in Science</span></p>
+          </li>
+        </ul>
+      </details>
+      <p class="footnote">* Equal contribution</p>
+    </section>
 
-                <p>
-                  <a href=https://arxiv.org/abs/2305.15603>Learning Lagrangian Fluid Mechanics with E(3)-Equivariant Graph Neural Networks</a> -- <a href=https://github.com/tumaer/sph-hae class="code-button">[code]</a> <br>
-                  AP Toshev, <b class="my-name">G Galletti</b>, J Brandstetter, S Adami, NA Adams <br>
-                  <span>&#8618;</span> 2023, Geometric Science of Information.
-                </p>
+    <section id="experience">
+      <h2>Experience &amp; education</h2>
+      <div class="exp-wrap" data-trim="2023">
+        <div class="tl-vert-wrap" aria-hidden="true"></div>
+        <div class="tl-horiz-wrap" aria-hidden="true"></div>
+        <div>
+          <ul class="dated timeline">
+            <li style="--c:var(--f3)" data-start="2024-10" data-end="now">
+              <time>2024&ndash;now</time>
+              <div>
+                <b>PhD student</b>, Johannes Kepler University Linz
+                <p class="detail">Plasma turbulence simulations with <a href="https://ccfe.ukaea.uk/">UKAEA</a>.</p>
+              </div>
+            </li>
+            <li style="--c:var(--f2)" data-start="2026-04" data-end="2026-07">
+              <time>Apr&ndash;Jul 2026</time>
+              <div>
+                <b>Intern</b>, <a href="https://mistral.ai">Mistral AI</a> <span class="loc">&middot; Paris</span>
+                <p class="detail">Agentic workflows for engineering.</p>
+              </div>
+            </li>
+            <li style="--c:var(--f1)" data-start="2021-10" data-end="2024-08">
+              <time>2021&ndash;2024</time>
+              <div>
+                <b>MSc in Informatics</b> (Honors), Technical University of Munich
+                <p class="detail">Thesis: <em>Embedding Topological Graphs for Euclidean GNNs</em>.</p>
+              </div>
+            </li>
+          </ul>
+          <details class="more">
+            <summary>Earlier</summary>
+            <ul class="dated timeline earlier">
+              <li style="--c:var(--f4)" data-start="2022-10" data-end="2023-09">
+                <time>2022&ndash;2023</time>
+                <div>
+                  <b>Student researcher</b>, Technical University of Munich
+                  <p class="detail">Equivariant GNNs for particle fluids.</p>
+                </div>
+              </li>
+              <li style="--c:var(--link)" data-start="2021-12" data-end="2023-02">
+                <time>2021&ndash;2023</time>
+                <div>
+                  <b>Working student</b>, <a href="https://celonis.com">Celonis</a> <span class="loc">&middot; Munich</span>
+                  <p class="detail">Discrete-event process simulation.</p>
+                </div>
+              </li>
+              <li style="--c:var(--dim)" data-start="2018-09" data-end="2021-10">
+                <time>2018&ndash;2021</time>
+                <div>
+                  <b>BSc in Computer Science</b> (Summa Cum Laude), University of Bologna
+                  <p class="detail">Thesis: <em>The pyTORCS Environment for Deep RL</em>.</p>
+                </div>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
 
-                <br>
-                <span class="equal-contribution">*<i>Equal contribution</i></span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+    <section id="blog">
+      <h2>Blog</h2>
+      <ul class="dated">
+        <li><time datetime="2026-04">Apr 2026</time><a href="blog/gyaradax.html">gyaradax: Local Gyrokinetics in JAX</a></li>
+        <li><time datetime="2025-11">Nov 2025</time><a href="blog/gyroswin.html">GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence</a></li>
+      </ul>
+    </section>
 
-        <!-- blog -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <heading>Blog</heading>
-                <p class="blog-card">
-                  [04/2026] &nbsp; -- &nbsp;
-                  <a href="blog/gyaradax.html">gyaradax: Local Gyrokinetics in JAX</a>
-                </p>
-                <p class="blog-card">
-                  [02/2026] &nbsp; -- &nbsp;
-                  <a href="https://ml-jku.github.io/blog/2026/pinc/">PINC: Physics-Informed Neural Compression of Plasma Data</a>
-                </p>
-                <p class="blog-card">
-                  [11/2025] &nbsp; -- &nbsp;
-                  <a href="https://ml-jku.github.io/blog/2025/gyroswin/">GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence</a>
-                </p>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3><span><a href="https://github.com/gerkone/gyaradax">gyaradax</a> <span class="stars" data-repo="gerkone/gyaradax">15</span></span></h3>
+          <p>Differentiable local flux-tube gyrokinetic solver in JAX, with custom CUDA kernels.</p>
+        </div>
+        <div class="card">
+          <h3><span><a href="https://github.com/ml-jku/neural-gyrokinetics">neural-gyrokinetics</a> <span class="stars" data-repo="ml-jku/neural-gyrokinetics">42</span></span></h3>
+          <p>ML tools to accelerate plasma turbulence simulations. Home of GyroSwin and GyroFlow.</p>
+        </div>
+        <div class="card">
+          <h3><span><a href="https://github.com/tumaer/jax-sph">jax-sph</a> <span class="stars" data-repo="tumaer/jax-sph">82</span></span></h3>
+          <p>Differentiable, ML-oriented Smoothed Particle Hydrodynamics (SPH) solver in JAX.</p>
+        </div>
+        <div class="card">
+          <h3>
+            <span><a href="https://github.com/gerkone/segnn-jax">segnn</a> <span class="stars" data-repo="gerkone/segnn-jax">24</span></span>
+            <span><a href="https://github.com/gerkone/painn-jax">painn</a> <span class="stars" data-repo="gerkone/painn-jax">11</span></span>
+            <span><a href="https://github.com/gerkone/egnn-jax">egnn</a> <span class="stars" data-repo="gerkone/egnn-jax">14</span></span>
+          </h3>
+          <p>Popular equivariant graph neural network models, written in JAX.</p>
+        </div>
+        <div class="card">
+          <h3><span><a href="https://github.com/gerkone/pyTORCS-docker">pyTORCS-docker</a> <span class="stars" data-repo="gerkone/pyTORCS-docker">19</span></span></h3>
+          <p>Container-based <a href="https://en.wikipedia.org/wiki/TORCS">TORCS</a> environment for reinforcement learning. Part of my BSc thesis.</p>
+        </div>
+      </div>
+    </section>
 
-        <!-- projects -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <heading>Projects</heading>
-                <span style="display:block; margin-top:-25px;"></span>
-                <p>
-                  <div class="row">
-                    <div class="card">
-                      <h3 class="cardtitle"><a class="repo-star" href="https://github.com/gerkone/gyaradax"><code>gyaradax</code><img class="star-badge" src="https://img.shields.io/github/stars/gerkone/gyaradax?style=flat-square&label=%E2%98%85&color=c27721&labelColor=2b2b40" alt="gyaradax stars"></a></h3>
-                      <p>
-                        Differentiable local flux-tube gyrokinetic solver in JAX, with custom CUDA kernels.
-                      </p>
-                    </div>
-
-                    <div class="card">
-                      <h3 class="cardtitle cardtitle-repos">
-                        <a class="repo-star" href="https://github.com/gerkone/segnn-jax"><code>segnn</code><img class="star-badge" src="https://img.shields.io/github/stars/gerkone/segnn-jax?style=flat-square&label=%E2%98%85&color=c27721&labelColor=2b2b40" alt="segnn-jax stars"></a>
-                        <a class="repo-star" href="https://github.com/gerkone/painn-jax"><code>painn</code><img class="star-badge" src="https://img.shields.io/github/stars/gerkone/painn-jax?style=flat-square&label=%E2%98%85&color=c27721&labelColor=2b2b40" alt="painn-jax stars"></a>
-                        <a class="repo-star" href="https://github.com/gerkone/egnn-jax"><code>egnn</code><img class="star-badge" src="https://img.shields.io/github/stars/gerkone/egnn-jax?style=flat-square&label=%E2%98%85&color=c27721&labelColor=2b2b40" alt="egnn-jax stars"></a>
-                        <span class="title-suffix">in JAX</span>
-                      </h3>
-                      <p>Collection of popular equivariant graph neural network models, written in JAX.
-                      </p>
-                    </div>
-
-                    <div class="card">
-                      <h3 class="cardtitle"><a class="repo-star" href="https://github.com/tumaer/jax-sph"><code>jax-sph</code><img class="star-badge" src="https://img.shields.io/github/stars/tumaer/jax-sph?style=flat-square&label=%E2%98%85&color=c27721&labelColor=2b2b40" alt="jax-sph stars"></a></h3>
-                      <p>
-                        Differentiable, ML oriented Smoothed Particle Hydrodynamics (SPH) solver, using JAX.
-                      </p>
-                    </div>
-
-                    <div class="card">
-                      <h3 class="cardtitle"><a class="repo-star" href="https://github.com/gerkone/pytorcs-docker"><code>pyTORCS-docker</code><img class="star-badge" src="https://img.shields.io/github/stars/gerkone/pytorcs-docker?style=flat-square&label=%E2%98%85&color=c27721&labelColor=2b2b40" alt="pyTORCS-docker stars"></a></h3>
-                      <p>
-                        Container-based <a href="https://en.wikipedia.org/wiki/TORCS">TORCS</a> environment for reinforcement learning. Part of my BSc thesis.
-                      </p>
-                    </div>
-                  </div>
-                </p>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <!-- footer -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px">
-                <br>
-                <p style="text-align:left;font-size:small;">
-                  Updated <i>July 2026</i>
-                </p>
-            </td>
-            <td style="padding:0px">
-              <br>
-            </td>
-          </tr>
-        </tbody></table>
-      </td>
-    </tr>
-  </table>
-
-  <!-- theme toggle -->
-  <script>
-  function toggleTheme() {
-    var html = document.documentElement;
-    var current = html.getAttribute('data-theme');
-    var next = current === 'dark' ? 'light' : 'dark';
-    html.setAttribute('data-theme', next);
-    document.getElementById('theme-icon').innerHTML = next === 'dark' ? '&#9788;' : '&#9790;';
-    localStorage.setItem('theme', next);
-  }
-  (function() {
-    var saved = localStorage.getItem('theme');
-    if (saved) {
-      document.documentElement.setAttribute('data-theme', saved);
-      document.getElementById('theme-icon').innerHTML = saved === 'dark' ? '&#9788;' : '&#9790;';
-    }
-  })();
-  </script>
+    <footer>Updated December 2026</footer>
+  </main>
 </body>
 </html>

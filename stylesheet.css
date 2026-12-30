@@ -167,6 +167,17 @@ footer { margin-top: 30px; padding-top: 14px; border-top: 1px dashed var(--borde
 .post h3 { margin: 28px 0 8px; font-size: 1.02rem; }
 .post strong { color: var(--heading); }
 .post code { color: var(--accent); }
+.about p, #research p, .post p:not(.subtitle):not(.footnote), .post ul:not(.links) li, .post ol li, .post .tldr, .post .note {
+  text-align: justify;
+  text-justify: inter-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 6 3 3;
+  text-wrap: pretty;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+.post h1, .post h2, .post h3, .post figcaption { text-wrap: balance; }
 .post li { margin-bottom: 6px; }
 .post ul { padding-left: 22px; }
 .post .links { margin: 18px 0 24px; padding: 0; }
@@ -237,6 +248,7 @@ footer { margin-top: 30px; padding-top: 14px; border-top: 1px dashed var(--borde
 
   .post { padding-top: 0; }
   .post h1 { font-size: 1.45rem; }
+  .about p, #research p, .post p:not(.subtitle):not(.footnote), .post ul:not(.links) li, .post ol li, .post .tldr, .post .note { text-align: left; -webkit-hyphens: none; hyphens: none; }
   .pair { grid-template-columns: 1fr; }
   .post th, .post td { padding: 8px; }
 }

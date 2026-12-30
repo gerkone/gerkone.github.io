@@ -8,8 +8,7 @@ function store(key, value) {
   try { localStorage.setItem(key, value); } catch {}
 }
 
-const systemTheme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-root.dataset.theme = readStored('theme') || systemTheme;
+root.dataset.theme = readStored('theme') || 'light';
 
 function toggleTheme() {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
